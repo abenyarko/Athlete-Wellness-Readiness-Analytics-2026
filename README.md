@@ -7,7 +7,7 @@
 
 Transforming repeated athlete wellness observations into an evidence-based framework for understanding individual variation, identifying meaningful changes, and supporting operational decision-making.
 
-**Project Status:** 2026 analysis completed; repository documentation and supporting files being organized for publication.
+**Project Status:** 2026 analysis completed; Power BI dashboard screenshots published; supporting technical documentation continues to be organized.
 
 ---
 
@@ -260,31 +260,70 @@ They should be interpreted alongside sample sizes, uncertainty intervals, and de
 
 ---
 
-## Data Visualization and Decision Support
+## Power BI Dashboard | 2026
 
-The analysis uses visual reporting to communicate statistical findings to technical and nontechnical audiences.
+The 2026 Power BI dashboard provides a visual companion to the longitudinal wellness analysis. Its report pages help stakeholders explore season-level patterns, compare wellness indicators, review individual-level information, and understand the data and metric definitions.
 
-### Executive Wellness Overview
+**[Browse all six Power BI screenshots](dashboard/)** | **[Dashboard documentation](dashboard/README.md)**
 
-Provides a summary of wellness distributions, participation patterns, and major differences across the season.
+### 1. Season Overview
 
-### Weekly Wellness Trends
+A high-level starting point for reviewing the season's wellness reporting and exploring the broader patterns represented in the dataset.
 
-Compares wellness indicators and composite scores across survey days to identify recurring patterns in training and recovery periods.
+![Power BI 2026 Season Overview](dashboard/Season_Overview_2026.png)
 
-### Position-Level Comparisons
+[Open full-size Season Overview screenshot](dashboard/Season_Overview_2026.png)
 
-Displays weighted estimates, confidence intervals, and standardized wellness patterns by playing position.
+### 2. Interactive Season Overview
 
-### Position-by-Day Readiness Heatmap
+This screenshot illustrates the overview's slicer and filtering experience for stakeholder-driven exploration.
 
-Visualizes mean baseline-relative wellness values across positions and survey days to highlight where closer contextual review may be useful.
+![Power BI Season Overview with slicers](dashboard/Season_Overview_Slicers_2026.png)
 
-### Individualized Monitoring Framework
+[Open full-size Season Overview slicers screenshot](dashboard/Season_Overview_Slicers_2026.png)
 
-Establishes the methodological foundation for athlete-specific trend charts, baseline comparisons, and future longitudinal monitoring dashboards.
+### 3. Wellness Drivers
 
-*Dashboard images and analytical figures will be added manually after the final visual assets are prepared.*
+This report view supports interpretation of the component wellness measures alongside the composite wellbeing metric. Because the composite is constructed from its components, a dashboard labeled "drivers" does **not** establish independent predictors or causal effects.
+
+![Power BI Wellness Drivers](dashboard/Wellness_Drivers.png)
+
+[Open full-size Wellness Drivers screenshot](dashboard/Wellness_Drivers.png)
+
+### 4. Individual Primary Drivers
+
+This screenshot showcases the individual-focused reporting view, supporting contextual review of wellness indicators and their relative contributions to an athlete's recorded wellbeing.
+
+![Power BI Individual Primary Drivers](dashboard/Wellness_Drivers_%20Individual_Primary_Drivers.png)
+
+[Open full-size Individual Primary Drivers screenshot](dashboard/Wellness_Drivers_%20Individual_Primary_Drivers.png)
+
+### 5. Longitudinal Readiness
+
+The longitudinal view helps communicate changes in recorded wellness and readiness-related indicators across repeated observations. Retrospective baseline-relative measures should not be interpreted as prospectively validated readiness or injury-risk predictions.
+
+![Power BI Longitudinal Readiness](dashboard/Longitudinal_Readiness.png)
+
+[Open full-size Longitudinal Readiness screenshot](dashboard/Longitudinal_Readiness.png)
+
+### 6. Metadata and Reporting Definitions
+
+The metadata page provides supporting context for interpreting report content. Documented definitions, data coverage and methodological limitations are essential when presenting analytics to nontechnical stakeholders.
+
+![Power BI Dashboard Metadata](dashboard/MetaData.png)
+
+[Open full-size Metadata screenshot](dashboard/MetaData.png)
+
+### How the dashboard supports decisions
+
+The report views are designed to complement—not replace—the statistical analyses presented above:
+
+- **Season-level monitoring:** Explore trends and reporting patterns across the 2026 season.
+- **Wellness component interpretation:** Review sleep, stress, fatigue, soreness and motivation alongside composite wellbeing, without treating their arithmetic relationship as predictive validation.
+- **Individualized context:** Explore repeated observations and baseline-relative deviations rather than relying only on team-level averages.
+- **Transparency:** Provide access to metadata and communicate assumptions, reporting coverage and limitations.
+
+The dashboard is a descriptive and exploratory decision-support resource. It does not independently establish causation, diagnose injuries, predict future readiness, or demonstrate clinical outcome improvements. For survey-weighted regression, uncertainty estimates and position-by-day interactions, consult the **Analytical Methodology**, **Key Analytical Findings**, and **Methodological Limitations** sections of this README.
 
 ---
 
@@ -388,10 +427,10 @@ Evaluate predictive approaches only after establishing suitable independent outc
 | Survey statistics | R `survey` package, raking, bootstrap estimation |
 | Statistical inference | Confidence intervals, Rao–Scott tests, survey-weighted GLMs |
 | Longitudinal analytics | Repeated measures, individual baselines, Z-scores |
-| Visualization | R, ggplot2, comparative statistical charts |
+| Visualization | Power BI, R, ggplot2, comparative statistical charts |
 | Decision support | Analytical reporting, monitoring frameworks |
 | Version control | Git, GitHub |
-| Future development | Multilevel modeling, Power BI, R Shiny, automated pipelines |
+| Future development | Multilevel modeling, R Shiny, automated pipelines |
 
 ---
 
@@ -415,7 +454,7 @@ Athlete-Wellness-Readiness-Analytics-2026/
 │   └── Full technical report
 │
 ├── dashboard/
-│   └── Dashboard documentation
+│   ├── README.md — dashboard documentation\n│   └── Six Power BI dashboard screenshots
 │
 ├── visuals/
 │   └── Statistical figures and screenshots
@@ -424,7 +463,7 @@ Athlete-Wellness-Readiness-Analytics-2026/
     └── Data dictionary and documentation
 ```
 
-Supporting files will be uploaded manually. Raw identifiable athlete data will not be published.
+Power BI dashboard screenshots are available in `dashboard/`. Other supporting files will be uploaded or refined as they become publication-ready. Raw identifiable athlete data will not be published.
 
 ---
 
